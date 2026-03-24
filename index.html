@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tic Tac Toe</h1>
+    <div class="score-board">
+      <div class="score-item">X wins: <span id="scoreX">0</span></div>
+      <div class="score-item">O wins: <span id="scoreO">0</span></div>
+      <div class="score-item">Draws: <span id="scoreDraw">0</span></div>
+    </div>
+    <div id="gameModeControls" class="controls">
+      <button id="twoPlayerBtn" class="btn active">2 Player Mode</button>
+      <button id="aiBtn" class="btn">Play vs AI</button>
+    </div>
+    <div id="difficultyControls" class="controls hidden">
+      <button id="easyBtn" class="btn">Easy</button>
+      <button id="mediumBtn" class="btn">Medium</button>
+      <button id="hardBtn" class="btn active">Hard</button>
+    </div>
+    <div class="status">
+      <p id="player-turn">Current turn: <strong id="currentPlayerText">X</strong></p>
+      <p id="message"></p>
+      <p id="aiThinking" class="hidden">AI is thinking...</p>
+    </div>
+    <div class="controls">
+      <label class="sound-toggle">
+        <input id="soundToggle" type="checkbox" checked /> Enable sound
+      </label>
+    </div>
+    <div id="board" class="board" aria-label="Tic Tac Toe board"></div>
+    <button id="restartBtn" class="btn restart">Restart Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
